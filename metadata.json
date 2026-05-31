@@ -1,0 +1,6 @@
+{
+  "name": "Application Architecture Review",
+  "description": "A self-service Security Architecture Review intake web page for internal application teams to identify required controls and checklist items before engaging InfoSec.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
